@@ -4,6 +4,8 @@ Public Privacy Policy and Terms & Conditions for **EdifyPDF** (KK Innovation Lab
 
 This repo is separate from the private app source so GitHub Pages can stay free.
 
+**Repository:** [kkinnovationlabs/edifypdf-legal](https://github.com/kkinnovationlabs/edifypdf-legal)
+
 ## Pages
 
 | Page | File |
@@ -17,20 +19,26 @@ This repo is separate from the private app source so GitHub Pages can stay free.
 - Android package name: `com.kkinnovationlabs.edifypdf`
 - Support: `support.kklabs@gmail.com`
 
-## Enable GitHub Pages
+## Live GitHub Pages
+
+Deployed from the Pages-configured branch (usually `main`):
+
+- Privacy: https://kkinnovationlabs.github.io/edifypdf-legal/privacy.html
+- Terms: https://kkinnovationlabs.github.io/edifypdf-legal/terms.html
+
+## Enable / verify GitHub Pages
 
 1. Push to the branch GitHub Pages deploys from (usually `main`).
 2. GitHub → **Settings** → **Pages** → confirm branch/folder.
-3. Open:
-   - https://kamran-pervez.github.io/pdfapp-legal/privacy.html
-   - https://kamran-pervez.github.io/pdfapp-legal/terms.html
+3. Open the live URLs above and confirm they load.
 
-Release/store builds pick up Pages content on the next cold start only if the
-app already links these URLs (it does). After editing legal HTML, **push this
-repo** so the live pages update.
+Release/store builds open these URLs from the app. After editing legal HTML,
+**push this repo** (and merge to the Pages branch) so the live pages update.
 
 ## App wiring
 
-- Privacy: `https://kamran-pervez.github.io/pdfapp-legal/privacy.html`
-- Terms: `https://kamran-pervez.github.io/pdfapp-legal/terms.html`
+The Flutter app reads these constants from `AppStoreLinks`:
+
+- Privacy: `https://kkinnovationlabs.github.io/edifypdf-legal/privacy.html`
+- Terms: `https://kkinnovationlabs.github.io/edifypdf-legal/terms.html`
 - Support: `support.kklabs@gmail.com`
